@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-31T17:54:39.431504+00:00",
+  "git": {
+    "local_count": 3,
+    "remote_count": 4,
+    "mismatches": [],
+    "missing_remote": [],
+    "extra_remote": []
+  },
+  "checksums": {
+    "ok": 4,
+    "failed": [],
+    "missing": []
+  },
+  "release_assets": {
+    "local_count": 5,
+    "remote_count": 5,
+    "size_mismatches": [],
+    "missing_remote": []
+  },
+  "bundle_verify": {
+    "ok": true,
+    "output": "The bundle contains these 3 refs:\n2d157dd78933c134f1df2313078c406afc291e38 refs/heads/master\n959a4cc6338284e396554c04e04abec364248e5e refs/pull/1/head\nb09ecb4723b08709df0305bf4b27bab7d5c06d6a refs/pull/1/merge\nThe bundle records a complete history.\n/home/user/v2ray-sspanel-v3-mod_Uim-plugin-mirror-20270101/archive/20270101-015353/v2ray-sspanel-v3-mod_Uim-plugin-all-refs-20270101-015353.bundle is okay"
+  },
+  "ok": true
+}

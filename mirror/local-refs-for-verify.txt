@@ -1,0 +1,8 @@
+2d157dd78933c134f1df2313078c406afc291e38	refs/heads/master
+2d157dd78933c134f1df2313078c406afc291e38	refs/remotes/target/master
+959a4cc6338284e396554c04e04abec364248e5e	refs/heads/pr/1
+959a4cc6338284e396554c04e04abec364248e5e	refs/pull/1/head
+959a4cc6338284e396554c04e04abec364248e5e	refs/remotes/target/pr/1
+b09ecb4723b08709df0305bf4b27bab7d5c06d6a	refs/heads/pr/1-merge
+b09ecb4723b08709df0305bf4b27bab7d5c06d6a	refs/pull/1/merge
+b09ecb4723b08709df0305bf4b27bab7d5c06d6a	refs/remotes/target/pr/1-merge

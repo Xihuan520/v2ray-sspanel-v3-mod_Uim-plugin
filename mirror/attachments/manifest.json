@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-31T17:54:28.001744+00:00",
+  "source_files_scanned": 57,
+  "urls_total": 2762,
+  "candidate_attachments": 2,
+  "downloaded_or_cached": 0,
+  "failed": 2,
+  "bytes": 0,
+  "attachments": [
+    {
+      "url": "https://github.com/docker/compose/releases/download/1.17.1/docker-compose-`uname",
+      "url_sha1_16": "5f3ec51cf57d95b1",
+      "classification": "github-attachment",
+      "sources": [
+        "install.sh"
+      ],
+      "labels": [],
+      "local_path": "files/5f3ec51cf57d95b1-docker-compose-_uname",
+      "bytes": 0,
+      "sha256": null,
+      "status": 404,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T17:54:27.377904+00:00",
+      "error": "HTTP 404: Not Found"
+    },
+    {
+      "url": "https://github.com/rico93/v2ray-sspanel-v3-mod_Uim-plugin/releases/download/$",
+      "url_sha1_16": "7b6ed98b56162dfd",
+      "classification": "github-attachment",
+      "sources": [
+        "install-release.sh"
+      ],
+      "labels": [],
+      "local_path": "files/7b6ed98b56162dfd-attachment.bin",
+      "bytes": 0,
+      "sha256": null,
+      "status": 404,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T17:54:27.379243+00:00",
+      "error": "HTTP 404: Not Found"
+    }
+  ]
+}
