@@ -84,7 +84,7 @@ func (client *client) loadConfig() {
 	client.config <- result
 }
 
-func (times ConfigTimes) UnmarshalXML(d *xml.Decoder, start xml.StartElement) error {
+func (times *ConfigTimes) UnmarshalXML(d *xml.Decoder, start xml.StartElement) error {
 	for _, attr := range start.Attr {
 		name := attr.Name.Local
 		if dl := strings.HasPrefix(name, "dl"); dl || strings.HasPrefix(name, "ul") {
@@ -92,10 +92,13 @@ func (times ConfigTimes) UnmarshalXML(d *xml.Decoder, start xml.StartElement) er
 			if err != nil {
 				return err
 			}
-			if num > cap(times) {
+			if num < 1 {
+				return nil
+			}
+			if num > len(*times) {
 				newTimes := make([]ConfigTime, num)
-				copy(newTimes, times)
-				times = newTimes[0:num]
+				copy(newTimes, *times)
+				*times = newTimes[0:num]
 			}
 
 			speed, err := strconv.ParseUint(attr.Value, 10, 32)
@@ -104,9 +107,9 @@ func (times ConfigTimes) UnmarshalXML(d *xml.Decoder, start xml.StartElement) er
 				return err
 			}
 			if dl {
-				times[num-1].Download = uint32(speed)
+				(*times)[num-1].Download = uint32(speed)
 			} else {
-				times[num-1].Upload = uint32(speed)
+				(*times)[num-1].Upload = uint32(speed)
 			}
 		}
 	}

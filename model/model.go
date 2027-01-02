@@ -18,10 +18,10 @@ type UserTrafficLog struct {
 }
 
 type NodeInfo struct {
-	NodeID     uint
-	Server_raw string `json:"server"`
-	Sort       uint   `json:"sort"`
-	Server     map[string]interface{}
+	NodeID     uint                   `json:"node_id"`
+	Server_raw string                 `json:"server"`
+	Sort       uint                   `json:"sort"`
+	Server     map[string]interface{} `json:"-"`
 }
 
 type UserOnLineIP struct {
