@@ -1,0 +1,64 @@
+=== RUN   TestUserModelJSONRoundTrip
+--- PASS: TestUserModelJSONRoundTrip (0.00s)
+=== RUN   TestUserTrafficLogTags
+--- PASS: TestUserTrafficLogTags (0.00s)
+=== RUN   TestDisNodeInfoTags
+--- PASS: TestDisNodeInfoTags (0.00s)
+=== RUN   TestUserOnLineIPTags
+--- PASS: TestUserOnLineIPTags (0.00s)
+PASS
+ok  	audit.local/pure/model	0.006s
+=== RUN   TestCoordinatesDistanceKnownCityPair
+    audit_extra_test.go:21: 广州→北京 大圆距离 1888.6 km
+--- PASS: TestCoordinatesDistanceKnownCityPair (0.00s)
+=== RUN   TestCoordinatesDistanceToSelfIsZero
+--- PASS: TestCoordinatesDistanceToSelfIsZero (0.00s)
+=== RUN   TestCoordinatesDistanceIsSymmetric
+--- PASS: TestCoordinatesDistanceIsSymmetric (0.00s)
+=== RUN   TestServersXMLParsing
+--- PASS: TestServersXMLParsing (0.00s)
+=== RUN   TestServersSortByDistance
+--- PASS: TestServersSortByDistance (0.00s)
+=== RUN   TestRelativeURL
+--- PASS: TestRelativeURL (0.00s)
+=== RUN   TestNewOptsDefaults
+--- PASS: TestNewOptsDefaults (0.00s)
+=== RUN   TestMeasureLatencyAllErrors
+--- PASS: TestMeasureLatencyAllErrors (0.00s)
+=== RUN   Test_measureLatency
+=== RUN   Test_measureLatency/Client.Get()_error_with_DefaultErrorLatency_input
+=== RUN   Test_measureLatency/Client.Get()_error_with_10_Second_input
+--- PASS: Test_measureLatency (0.00s)
+    --- PASS: Test_measureLatency/Client.Get()_error_with_DefaultErrorLatency_input (0.00s)
+    --- PASS: Test_measureLatency/Client.Get()_error_with_10_Second_input (0.00s)
+=== RUN   TestUpload
+=== RUN   TestUpload/default_options
+2027/01/02 15:34:38 [info] SSPanelPlugin: Retrieving speedtest.net configuration...
+2027/01/02 15:34:39 [info] SSPanelPlugin: Retrieving speedtest.net server list...
+2027/01/02 15:34:42 [info] SSPanelPlugin: Measuring server latencies...
+2027/01/02 15:35:04 [warning] SSPanelPlugin: [http://speed.skymedia.mn:8080/speedtest/upload.php] Upload failed: Post "http://speed.skymedia.mn:8080/speedtest/upload.php": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2027/01/02 15:35:04 [warning] SSPanelPlugin: [http://speed.skymedia.mn:8080/speedtest/upload.php] Upload failed: Post "http://speed.skymedia.mn:8080/speedtest/upload.php": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2027/01/02 15:35:04 [warning] SSPanelPlugin: [http://speed.skymedia.mn:8080/speedtest/upload.php] Upload failed: Post "http://speed.skymedia.mn:8080/speedtest/upload.php": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2027/01/02 15:35:04 [warning] SSPanelPlugin: [http://speed.skymedia.mn:8080/speedtest/upload.php] Upload failed: Post "http://speed.skymedia.mn:8080/speedtest/upload.php": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2027/01/02 15:35:04 [warning] SSPanelPlugin: [http://speed.skymedia.mn:8080/speedtest/upload.php] Upload failed: Post "http://speed.skymedia.mn:8080/speedtest/upload.php": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2027/01/02 15:35:04 [warning] SSPanelPlugin: [http://speed.skymedia.mn:8080/speedtest/upload.php] Upload failed: Post "http://speed.skymedia.mn:8080/speedtest/upload.php": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+    upload_test.go:41: upload 0 bps
+=== RUN   TestUpload/quiet_option
+    upload_test.go:41: upload 5574903 bps
+--- PASS: TestUpload (61.89s)
+    --- PASS: TestUpload/default_options (26.36s)
+    --- PASS: TestUpload/quiet_option (35.54s)
+PASS
+ok  	audit.local/pure/speedtest	61.903s
+=== RUN   TestInStr
+--- PASS: TestInStr (0.00s)
+=== RUN   TestMD5KnownVectors
+--- PASS: TestMD5KnownVectors (0.00s)
+=== RUN   TestGetRandomStringLengthAndCharset
+--- PASS: TestGetRandomStringLengthAndCharset (0.00s)
+=== RUN   TestGetSystemLoadFormat
+--- PASS: TestGetSystemLoadFormat (0.00s)
+=== RUN   TestGetSystemUptimeNumeric
+--- PASS: TestGetSystemUptimeNumeric (0.00s)
+PASS
+ok  	audit.local/pure/utility	0.006s

@@ -1,0 +1,3 @@
+go: finding module for package golang.org/x/sys/unix
+go: toolchain upgrade needed to resolve golang.org/x/sys/unix
+go: golang.org/x/sys@v0.51.0 requires go >= 1.26.0 (running go 1.23.0; GOTOOLCHAIN=local)

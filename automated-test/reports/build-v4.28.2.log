@@ -1,0 +1,2 @@
+go: finding module for package v2ray.com/core/app/router/command
+client/userRuleServerClient.go:6:2: module v2ray.com/core@latest found (v4.19.1+incompatible, replaced by ../third_party/v2ray-core-v4.28.2), but does not contain package v2ray.com/core/app/router/command

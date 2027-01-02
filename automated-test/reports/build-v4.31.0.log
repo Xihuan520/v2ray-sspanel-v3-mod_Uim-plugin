@@ -1,0 +1,10 @@
+# github.com/rico93/v2ray-sspanel-v3-mod_Uim-plugin/client
+client/userRuleServerClient.go:10:18: undefined: userruleservice.RuleServerClient
+client/userRuleServerClient.go:15:37: undefined: userruleservice.NewRuleServerClient
+client/userRuleServerClient.go:20:14: s.AddUserRule undefined (type *UserRuleServerClient has no field or method AddUserRule)
+client/userRuleServerClient.go:20:65: undefined: userruleservice.AddUserRuleRequest
+client/userRuleServerClient.go:28:14: s.RemoveUserRule undefined (type *UserRuleServerClient has no field or method RemoveUserRule)
+client/userRuleServerClient.go:28:68: undefined: userruleservice.RemoveUserRequest
+client/handlerServiceClient.go:50:41: undefined: shadowsocks.CipherType_XCHACHA20_POLY1305
+client/handlerServiceClient.go:309:4: unknown field Ota in struct literal of type shadowsocks.Account
+client/handlerServiceClient.go:309:28: undefined: shadowsocks.Account_Auto

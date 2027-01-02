@@ -1,0 +1,17 @@
+--- a/model/model.go	2020-02-16 12:31:02.000000000 +0800
++++ b/model/model.go	2027-01-02 15:33:08.684818000 +0800
+@@ -18,10 +18,10 @@
+ }
+ 
+ type NodeInfo struct {
+-	NodeID     uint
+-	Server_raw string `json:"server"`
+-	Sort       uint   `json:"sort"`
+-	Server     map[string]interface{}
++	NodeID     uint                   `json:"node_id"`
++	Server_raw string                 `json:"server"`
++	Sort       uint                   `json:"sort"`
++	Server     map[string]interface{} `json:"-"`
+ }
+ 
+ type UserOnLineIP struct {

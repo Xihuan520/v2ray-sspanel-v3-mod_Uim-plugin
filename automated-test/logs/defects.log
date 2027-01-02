@@ -1,0 +1,11 @@
+=== RUN   TestDefectNodeInfoJSONTags
+    defect_test.go:20: 缺陷1：NodeID want 9 got 0（字段缺少 json:"node_id" 标签）
+--- FAIL: TestDefectNodeInfoJSONTags (0.00s)
+FAIL
+FAIL	audit.local/pure/model	0.010s
+=== RUN   TestDefectConfigTimesAttributes
+    defect_test.go:23: 缺陷3：times want len 2 got 0（值接收者扩容不生效）
+--- FAIL: TestDefectConfigTimesAttributes (0.00s)
+FAIL
+FAIL	audit.local/pure/speedtest	0.010s
+FAIL
